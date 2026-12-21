@@ -8,8 +8,7 @@ import "./globals.css";
 
 const plexSerif = IBM_Plex_Serif({
   variable: "--font-plex-serif",
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
+  weight: "500",
   subsets: ["latin"],
 });
 
@@ -21,7 +20,7 @@ const plexSans = IBM_Plex_Sans({
 
 const plexMono = IBM_Plex_Mono({
   variable: "--font-plex-mono",
-  weight: ["400", "500"],
+  weight: "400",
   subsets: ["latin"],
 });
 
@@ -42,7 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${plexSerif.variable} ${plexSans.variable} ${plexMono.variable} h-full antialiased`}
     >
-      <body id="top" className="min-h-full bg-background font-sans text-ink">
+      <body id="top" className="min-h-full">
         <Header />
         <main>{children}</main>
         <Footer />

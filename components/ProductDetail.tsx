@@ -7,14 +7,16 @@ import { ProjectCard } from "@/components/ProjectCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import { productIntro, type Product } from "@/data/products";
 import { projectPhotoSlots, projects } from "@/data/projects";
-import { site } from "@/lib/site";
+import { site, sizeOptions } from "@/lib/site";
 
 export function ProductDetail({ product }: { product: Product }) {
   const specs = [
     { field: "Container type", value: product.name },
     {
       field: "Available sizes",
-      value: "8 × 10, 8 × 20, 10 × 20, 10 × 30, 12 × 20, 12 × 40 ft, or custom size",
+      value: `${sizeOptions
+        .map((size) => `${size.width} × ${size.length}`)
+        .join(", ")} ft, or custom size`,
     },
     { field: "Maximum size", value: site.maxSizeLong },
     { field: "Layout", value: "Customized to the approved design" },

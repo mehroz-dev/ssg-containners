@@ -1,3 +1,4 @@
+import { Eyebrow } from "@/components/Eyebrow";
 import { cn } from "@/lib/cn";
 
 /**
@@ -25,15 +26,9 @@ export function SectionHeading({
   return (
     <div className={cn("max-w-3xl", className)}>
       {eyebrow ? (
-        <p
-          className={cn(
-            "inline-flex items-center gap-3 font-mono text-xs tracking-[0.18em] uppercase",
-            dark ? "text-accent-soft" : "text-accent",
-          )}
-        >
-          <span className="h-px w-8 bg-current" />
+        <Eyebrow className={dark ? "text-accent-soft" : "text-accent"}>
           {eyebrow}
-        </p>
+        </Eyebrow>
       ) : null}
       <h2
         className={cn(

@@ -86,14 +86,9 @@ export const sizeOptions = [
 
 /** Short labels for the quote form's size select. */
 export const formSizeOptions = [
-  "8 × 10 ft",
-  "8 × 20 ft",
-  "10 × 20 ft",
-  "10 × 30 ft",
-  "12 × 20 ft",
-  "12 × 40 ft",
+  ...sizeOptions.map((size) => `${size.width} × ${size.length} ft`),
   "Custom size",
-] as const;
+];
 
 export const customizationNote =
   "These are customization options available on request; not every unit includes every feature.";

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Container } from "@/components/Container";
+import { Eyebrow } from "@/components/Eyebrow";
 import { ArrowRight } from "@/components/icons";
 import { sisterBusinesses } from "@/lib/site";
 
@@ -20,10 +21,7 @@ export function GroupBanner() {
 
           <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-16">
             <div>
-              <p className="inline-flex items-center gap-3 font-mono text-xs tracking-[0.18em] text-accent uppercase">
-                <span className="h-px w-8 bg-current" />
-                Part of the group
-              </p>
+              <Eyebrow>Part of the group</Eyebrow>
               <h2 className="mt-5 text-4xl leading-[1.08] tracking-tight text-ink sm:text-5xl">
                 Backed by the{" "}
                 <span className="text-primary">Shahbaz Sons Group.</span>
@@ -49,7 +47,6 @@ export function GroupBanner() {
                         alt=""
                         width={64}
                         height={64}
-                        unoptimized
                         className="h-10 w-auto max-w-full object-contain"
                       />
                     </span>

@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { ContactForm } from "@/components/ContactForm";
+import { QuoteForm } from "@/components/QuoteForm";
 import { Container } from "@/components/Container";
+import { Eyebrow } from "@/components/Eyebrow";
 import { ArrowRight, MailIcon, PhoneIcon, PinIcon } from "@/components/icons";
 import { PageHeader } from "@/components/PageHeader";
-import { getProduct } from "@/data/products";
 import { GROUP_NAME, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -15,13 +17,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
 };
 
-export default async function ContactPage({
-  searchParams,
-}: PageProps<"/contact">) {
-  const { type } = await searchParams;
-  const slug = typeof type === "string" ? type : undefined;
-  const defaultType = slug && getProduct(slug) ? slug : undefined;
-
+export default function ContactPage() {
   return (
     <>
       <PageHeader
@@ -34,10 +30,7 @@ export default async function ContactPage({
       <section className="bg-background py-20 sm:py-28">
         <Container className="grid items-start gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
           <div>
-            <p className="inline-flex items-center gap-3 font-mono text-xs tracking-[0.18em] text-accent uppercase">
-              <span className="h-px w-8 bg-current" />
-              Get in touch
-            </p>
+            <Eyebrow>Get in touch</Eyebrow>
 
             <ul className="mt-8 space-y-3">
               <li className="flex gap-4 rounded-2xl border border-line bg-surface p-5">
@@ -113,7 +106,10 @@ export default async function ContactPage({
             </p>
           </div>
 
-          <ContactForm key={defaultType ?? "none"} defaultType={defaultType} />
+          {/* The prerendered fallback is the same form, without a preselection. */}
+          <Suspense fallback={<ContactForm />}>
+            <QuoteForm />
+          </Suspense>
         </Container>
       </section>
     </>

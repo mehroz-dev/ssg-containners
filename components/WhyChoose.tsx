@@ -21,7 +21,7 @@ export function WhyChoose() {
             >
               <div className="flex items-center justify-between">
                 <span className="grid h-12 w-12 place-items-center rounded-xl bg-linear-to-br from-primary/10 to-accent/10 text-primary transition group-hover:from-primary group-hover:to-sky-500 group-hover:text-white">
-                  <ValueIcon index={index % 6} className="h-6 w-6" />
+                  <ValueIcon index={index} className="h-6 w-6" />
                 </span>
                 <span className="font-mono text-xs text-ink/35">
                   0{index + 1}

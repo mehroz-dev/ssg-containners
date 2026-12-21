@@ -15,7 +15,6 @@ export function PageHeader({
   title,
   highlight,
   description,
-  children,
 }: {
   /** Trail after "Home"; the last crumb is the current page. */
   crumbs: readonly Crumb[];
@@ -25,7 +24,6 @@ export function PageHeader({
   /** Trailing phrase rendered in the accent gradient after the title. */
   highlight?: string;
   description?: string;
-  children?: React.ReactNode;
 }) {
   const trail: Crumb[] = [{ label: "Home", href: "/" }, ...crumbs];
 
@@ -91,7 +89,6 @@ export function PageHeader({
             {description}
           </p>
         ) : null}
-        {children}
       </Container>
     </section>
   );

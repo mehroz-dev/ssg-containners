@@ -1,3 +1,4 @@
+import { photos, type Photo } from "@/data/photos";
 import { customizationGroups, type CustomizationGroupId } from "@/lib/site";
 
 export type Product = {
@@ -9,6 +10,10 @@ export type Product = {
   customizationGroups: readonly CustomizationGroupId[];
   /** SEO keyword, used once on the detail page. */
   keyword: string;
+  /** Search-result title and description, where the default is too generic. */
+  seo?: { title: string; description: string };
+  /** The first one is the card image. Products without any show a placeholder. */
+  photos?: readonly Photo[];
 };
 
 const core = ["structural", "interior", "electrical"] as const;
@@ -23,6 +28,12 @@ export const products: readonly Product[] = [
       "Portable office containers for factories, construction sites, project offices and commercial operations.",
     customizationGroups: core,
     keyword: "office container Pakistan",
+    seo: {
+      title: "Office Container in Pakistan · Portable Office Containers Lahore",
+      description:
+        "Portable office containers made in Lahore for factories, sites and businesses. Custom size, layout and finishing up to 12 × 40 ft.",
+    },
+    photos: [photos.officeWorkstations, photos.executiveOffice],
   },
   {
     slug: "cafe-container",
@@ -32,6 +43,7 @@ export const products: readonly Product[] = [
       "Customized café containers with serving windows, counters and café interior layouts.",
     customizationGroups: [...core, "commercial"],
     keyword: "café container Pakistan",
+    photos: [photos.cafeGlassFront, photos.cafeAFrame],
   },
   {
     slug: "commercial-shop-container",
@@ -41,15 +53,22 @@ export const products: readonly Product[] = [
       "Portable shop and retail containers with a commercial shop front and branding.",
     customizationGroups: [...core, "commercial"],
     keyword: "container shop Pakistan",
+    photos: [photos.shopContainerExterior],
   },
   {
     slug: "residential-living-container",
     group: "main",
     name: "Residential Living Container",
     shortDescription:
-      "Residential container rooms and living units with insulation, ventilation and interior finishing.",
+      "Containers for home: living room containers, rooms and living units with insulation, ventilation and interior finishing.",
     customizationGroups: [...core, "residential"],
     keyword: "residential container Pakistan",
+    seo: {
+      title: "Container for Home · Living Room Container in Pakistan",
+      description:
+        "Containers for home made in Lahore: living room containers, extra rooms and living units with insulation and interior finishing, up to 12 × 40 ft.",
+    },
+    photos: [photos.aFrameExterior, photos.livingUnitInterior, photos.glassPartitionRoom],
   },
   {
     slug: "factory-accommodation-container",
@@ -59,6 +78,7 @@ export const products: readonly Product[] = [
       "Accommodation units for factory and project staff, built to the required layout.",
     customizationGroups: [...core, "residential"],
     keyword: "accommodation container Pakistan",
+    photos: [photos.accommodation],
   },
   {
     slug: "site-office-container",
@@ -68,6 +88,7 @@ export const products: readonly Product[] = [
       "Industrial and construction site offices designed for project operations.",
     customizationGroups: core,
     keyword: "site office container Lahore",
+    photos: [photos.siteOffice],
   },
   {
     slug: "washroom-container",
@@ -77,6 +98,7 @@ export const products: readonly Product[] = [
       "Portable washroom and bathroom containers with plumbing and fittings.",
     customizationGroups: core,
     keyword: "portable washroom container Pakistan",
+    photos: [photos.washroomExterior, photos.washroomFloorPlan, photos.kitchenetteWashroom],
   },
   {
     slug: "container-kitchen",
@@ -86,6 +108,7 @@ export const products: readonly Product[] = [
       "Container kitchens and food preparation units with kitchen work areas.",
     customizationGroups: [...core, "commercial"],
     keyword: "container kitchen Pakistan",
+    photos: [photos.containerKitchen],
   },
   {
     slug: "storage-container",
@@ -95,6 +118,7 @@ export const products: readonly Product[] = [
       "Container stores and storage units with shelving and secure doors.",
     customizationGroups: ["structural", "interior"],
     keyword: "storage container Lahore",
+    photos: [photos.storageContainer],
   },
   {
     slug: "container-classroom",
@@ -104,6 +128,7 @@ export const products: readonly Product[] = [
       "Container classrooms and training rooms for schools, sites and institutions.",
     customizationGroups: core,
     keyword: "container classroom Pakistan",
+    photos: [photos.containerClassroom],
   },
   {
     slug: "multi-unit-modular-building",
@@ -113,6 +138,7 @@ export const products: readonly Product[] = [
       "Multi-unit modular container buildings planned around the required layout.",
     customizationGroups: [...core, "residential"],
     keyword: "modular container building Pakistan",
+    photos: [photos.modularBuilding],
   },
   {
     slug: "customized-industrial-container",
@@ -122,6 +148,7 @@ export const products: readonly Product[] = [
       "Customized industrial and project containers built to the approved specification.",
     customizationGroups: allGroups,
     keyword: "custom container manufacturing Lahore",
+    photos: [photos.industrialContainer],
   },
 ];
 

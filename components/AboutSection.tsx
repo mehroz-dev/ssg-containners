@@ -1,7 +1,8 @@
 import { CompanyStats } from "@/components/CompanyStats";
 import { Container } from "@/components/Container";
-import { MediaPlaceholder } from "@/components/MediaPlaceholder";
+import { Photo } from "@/components/Photo";
 import { SectionHeading } from "@/components/SectionHeading";
+import { photos } from "@/data/photos";
 
 /** About page "Who We Are" block with the company stats underneath. */
 export function AboutSection() {
@@ -35,7 +36,11 @@ export function AboutSection() {
               </p>
             </div>
           </div>
-          <MediaPlaceholder className="min-h-[18rem] lg:min-h-full" />
+          <Photo
+            photo={photos.shopContainerExterior}
+            sizes="(min-width: 1024px) 46vw, 100vw"
+            className="aspect-square w-full self-center rounded-[1.75rem]"
+          />
         </div>
 
         <CompanyStats className="mt-14" />

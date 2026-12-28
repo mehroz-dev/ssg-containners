@@ -2,7 +2,8 @@ import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { HeroBackdrop } from "@/components/HeroBackdrop";
 import { ArrowRight } from "@/components/icons";
-import { MediaPlaceholder } from "@/components/MediaPlaceholder";
+import { Photo } from "@/components/Photo";
+import { photos } from "@/data/photos";
 import { GROUP_NAME, quoteHref, site } from "@/lib/site";
 
 export function HomeHero() {
@@ -70,7 +71,12 @@ export function HomeHero() {
             aria-hidden
             className="animate-drift-c absolute -inset-6 -z-10 rounded-[3rem] bg-conic-[from_140deg] from-primary/50 via-cyan-300/50 via-40% to-orange-300/50 opacity-60 blur-3xl"
           />
-          <MediaPlaceholder className="aspect-[4/3] w-full rounded-[2rem] bg-neutral-100/95 shadow-[0_30px_80px_-30px_rgb(15_23_42/0.35)] lg:aspect-[5/4]" />
+          <Photo
+            photo={photos.cafeGlassFront}
+            sizes="(min-width: 1024px) 46vw, 100vw"
+            eager
+            className="aspect-[4/3] w-full rounded-[2rem] shadow-[0_30px_80px_-30px_rgb(15_23_42/0.35)] lg:aspect-[5/4]"
+          />
 
         </div>
       </Container>

@@ -7,10 +7,10 @@ import { products } from "@/data/products";
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Products & Services: Office, Café, Shop & Residential Containers · SSG Containers Manufacturing",
+      "Portable Containers: Office, Home, Café & Shop · SSG Containers",
   },
   description:
-    "Office, café, shop, residential, washroom, kitchen, storage and classroom containers, manufactured to your size and layout in Lahore.",
+    "Portable office containers, containers for home, living room, café, shop, washroom, kitchen, storage and classroom containers, made in Lahore.",
   alternates: { canonical: "/products" },
 };
 

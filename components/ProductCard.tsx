@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "@/components/icons";
 import { MediaPlaceholder } from "@/components/MediaPlaceholder";
+import { Photo } from "@/components/Photo";
 import { cn } from "@/lib/cn";
 import { productHref, type Product } from "@/data/products";
 import { quoteHrefFor, site } from "@/lib/site";
@@ -25,7 +26,15 @@ export function ProductCard({
         className,
       )}
     >
-      <MediaPlaceholder className="aspect-[4/3] rounded-[1.25rem]" />
+      {product.photos ? (
+        <Photo
+          photo={product.photos[0]}
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+          className="aspect-[4/3] rounded-[1.25rem]"
+        />
+      ) : (
+        <MediaPlaceholder className="aspect-[4/3] rounded-[1.25rem]" />
+      )}
       <div className="flex flex-1 flex-col px-3 pt-5 pb-3">
         <h3 className="text-2xl tracking-tight text-ink">
           <Link href={productHref(product)} className="hover:text-primary">

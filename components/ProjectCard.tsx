@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { ArrowRight } from "@/components/icons";
 import { MediaPlaceholder } from "@/components/MediaPlaceholder";
+import { Photo } from "@/components/Photo";
 import { productHref } from "@/data/products";
-import { projectPhotoSlots, type Project } from "@/data/projects";
+import type { Project } from "@/data/projects";
 import { quoteHrefFor } from "@/lib/site";
 
 /**
@@ -31,23 +32,20 @@ export function ProjectCard({
 
   return (
     <article className="flex w-full flex-col overflow-hidden rounded-[1.75rem] border border-line bg-card p-3">
-      <div className="grid grid-cols-2 gap-2">
-        <MediaPlaceholder
-          caption={projectPhotoSlots[0]}
-          className="col-span-2 aspect-[16/10] rounded-[1.25rem]"
+      {project.photo ? (
+        <Photo
+          photo={project.photo}
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 85vw"
+          className="aspect-[4/3] rounded-[1.25rem]"
         />
-        {projectPhotoSlots.slice(1).map((slot) => (
-          <MediaPlaceholder
-            key={slot}
-            caption={slot}
-            className="aspect-[4/3] gap-1.5 rounded-[1rem] [&_svg]:h-6 [&_svg]:w-6 [&>span:last-child]:text-xs"
-          />
-        ))}
-      </div>
+      ) : (
+        <MediaPlaceholder className="aspect-[4/3] rounded-[1.25rem]" />
+      )}
 
       <div className="flex flex-1 flex-col px-3 pt-5 pb-3">
         <span className="w-fit rounded-full border border-line bg-surface px-3 py-1 font-mono text-[11px] tracking-wide text-ink/70 uppercase">
           {project.type}
+          {project.photo?.concept ? " · Design concept" : ""}
         </span>
         <h3 className="mt-4 text-2xl tracking-tight text-ink">
           {showDetailsLink ? (

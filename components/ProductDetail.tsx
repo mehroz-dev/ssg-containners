@@ -3,10 +3,12 @@ import { CustomizationOptions } from "@/components/CustomizationOptions";
 import { CustomizationNote } from "@/components/CustomizeContainer";
 import { MediaPlaceholder } from "@/components/MediaPlaceholder";
 import { PageHeader } from "@/components/PageHeader";
+import { Photo } from "@/components/Photo";
 import { ProjectCard } from "@/components/ProjectCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import { productIntro, type Product } from "@/data/products";
 import { projectPhotoSlots, projects } from "@/data/projects";
+import { cn } from "@/lib/cn";
 import { site, sizeOptions } from "@/lib/site";
 
 export function ProductDetail({ product }: { product: Product }) {
@@ -45,10 +47,30 @@ export function ProductDetail({ product }: { product: Product }) {
 
       {/* Gallery */}
       <section aria-label={`${product.name} photos`} className="bg-background pt-20 sm:pt-28">
-        <Container className="grid gap-4 md:grid-cols-3">
-          {projectPhotoSlots.map((slot) => (
-            <MediaPlaceholder key={slot} caption={slot} className="aspect-[4/3]" />
-          ))}
+        <Container
+          className={cn(
+            "grid gap-4",
+            product.photos?.length === 1 && "max-w-4xl",
+            product.photos?.length === 2 && "md:grid-cols-2",
+            (!product.photos || product.photos.length > 2) && "md:grid-cols-3",
+          )}
+        >
+          {product.photos
+            ? product.photos.map((photo) => (
+                <Photo
+                  key={photo.alt}
+                  photo={photo}
+                  sizes="(min-width: 768px) 33vw, 100vw"
+                  className="aspect-[4/3] rounded-[1.75rem]"
+                />
+              ))
+            : projectPhotoSlots.map((slot) => (
+                <MediaPlaceholder
+                  key={slot}
+                  caption={slot}
+                  className="aspect-[4/3]"
+                />
+              ))}
         </Container>
       </section>
 

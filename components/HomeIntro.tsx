@@ -1,6 +1,9 @@
+import Link from "next/link";
 import { Container } from "@/components/Container";
 import { SectionHeading } from "@/components/SectionHeading";
 import { relocationNote } from "@/lib/site";
+
+const linkClass = "text-primary underline-offset-4 hover:underline";
 
 /** "Portable Container Solutions for Every Purpose", right after the hero. */
 export function HomeIntro() {
@@ -23,6 +26,24 @@ export function HomeIntro() {
             retail shop, a factory accommodation unit or a residential container
             room, we manufacture solutions according to your size, layout and
             finishing requirements.
+          </p>
+          <p>
+            As a container manufacturing company in Lahore, we build every{" "}
+            <Link href="/products" className={linkClass}>
+              portable container
+            </Link>{" "}
+            to order, from an{" "}
+            <Link href="/products/office-container" className={linkClass}>
+              office container
+            </Link>{" "}
+            to a{" "}
+            <Link
+              href="/products/residential-living-container"
+              className={linkClass}
+            >
+              container for home or living room container
+            </Link>
+            .
           </p>
           <p>
             Our focus is on practical design, quality fabrication, customized

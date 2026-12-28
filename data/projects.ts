@@ -1,3 +1,5 @@
+import { photos, type Photo } from "@/data/photos";
+
 type ProjectType = "Office" | "Café" | "Shop" | "Residential" | "Industrial";
 
 /**
@@ -18,9 +20,10 @@ export type Project = {
   containerType?: string;
   features?: readonly string[];
   location?: string;
+  photo?: Photo;
 };
 
-/** The three photo slots each project will get. */
+/** Gallery slots shown on a product page that has no photos yet. */
 export const projectPhotoSlots = [
   "Front exterior view",
   "Side exterior view",
@@ -30,36 +33,42 @@ export const projectPhotoSlots = [
 export const projects: readonly Project[] = [
   {
     slug: "factory-office-container",
+    photo: photos.executiveOffice,
     title: "Factory Office Container",
     type: "Office",
     relatedProduct: "office-container",
   },
   {
     slug: "modern-cafe-container",
+    photo: photos.cafeGlassFront,
     title: "Modern Café Container",
     type: "Café",
     relatedProduct: "cafe-container",
   },
   {
     slug: "portable-commercial-shop",
+    photo: photos.shopContainerExterior,
     title: "Portable Commercial Shop",
     type: "Shop",
     relatedProduct: "commercial-shop-container",
   },
   {
     slug: "residential-living-container",
+    photo: photos.aFrameExterior,
     title: "Residential Living Container",
     type: "Residential",
     relatedProduct: "residential-living-container",
   },
   {
     slug: "industrial-site-office",
+    photo: photos.siteOffice,
     title: "Industrial Site Office",
     type: "Industrial",
     relatedProduct: "site-office-container",
   },
   {
     slug: "customized-container-project",
+    photo: photos.industrialContainer,
     title: "Customized Container Project",
     type: "Industrial",
     relatedProduct: "customized-industrial-container",

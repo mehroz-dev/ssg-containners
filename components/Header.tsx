@@ -8,11 +8,10 @@ import {
   ArrowRight,
   CloseIcon,
   MenuIcon,
-  WhatsAppIcon,
 } from "@/components/icons";
 import { Logo } from "@/components/Logo";
 import { cn } from "@/lib/cn";
-import { navLinks, quoteHref, site } from "@/lib/site";
+import { navLinks, quoteHref } from "@/lib/site";
 
 function isActive(pathname: string, href: string) {
   return href === "/" ? pathname === "/" : pathname.startsWith(href);
@@ -62,17 +61,6 @@ export function Header() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2">
-          <a
-            href={site.whatsapp.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="WhatsApp Chat"
-            className="inline-flex items-center gap-2 rounded-full bg-[#25d366] px-3 py-2.5 text-sm font-medium whitespace-nowrap text-white shadow-[0_8px_24px_-8px_rgb(37_211_102/0.7)] transition hover:bg-[#1ebe5a] sm:px-5"
-          >
-            <WhatsAppIcon className="h-4 w-4" />
-            <span className="hidden sm:inline">WhatsApp Chat</span>
-          </a>
-
           <Link
             href={quoteHref}
             className="group hidden items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-medium whitespace-nowrap text-white shadow-[0_8px_24px_-8px_rgb(242_106_46/0.7)] transition hover:bg-[#e05a1f] sm:inline-flex"
@@ -115,15 +103,6 @@ export function Header() {
                 {link.label}
               </Link>
             ))}
-            <a
-              href={site.whatsapp.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-[#25d366] px-5 py-3 text-sm font-medium text-white"
-            >
-              <WhatsAppIcon className="h-4 w-4" />
-              WhatsApp Chat
-            </a>
             <Link
               href={quoteHref}
               onClick={() => setOpen(false)}

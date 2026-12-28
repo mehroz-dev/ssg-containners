@@ -3,11 +3,14 @@ const ESTABLISHED_YEAR = 2001;
 
 export const GROUP_NAME = "Shahbaz Sons Group";
 
+export const homeTitle =
+  "Container Manufacturing in Pakistan · Portable Containers | SSG Containers";
+
 export const site = {
   name: "SSG Containers Manufacturing",
   url: "https://ssgcontainers.shahbazsonsgroup.com",
   description:
-    "SSG Containers Manufacturing, Lahore: custom office, café, shop and residential containers up to 12 × 40 ft, built to your size, layout and finishing requirements.",
+    "Container manufacturer in Lahore: portable containers, office containers, containers for home and living room containers, custom built up to 12 × 40 ft.",
   email: "arainbilal596@gmail.com",
   phone: { display: "+92 325 5000879", href: "tel:+923255000879" },
   whatsapp: { href: "https://wa.me/923255000879" },
@@ -268,6 +271,11 @@ export const faqs = [
     question: "Can a container be used for residential purposes?",
     answer:
       "Yes. Residential containers can be customized as living rooms, accommodation units and modular living spaces with suitable insulation, ventilation and interior finishing.",
+  },
+  {
+    question: "Can I get a living room container for my home?",
+    answer:
+      "Yes. We manufacture containers for home use, including living room containers and extra rooms, built to your size and layout with suitable insulation, ventilation and interior finishing.",
   },
   {
     question: "Do you provide air conditioning?",

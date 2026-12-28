@@ -18,9 +18,13 @@ export async function generateMetadata({
 
   return {
     title: {
-      absolute: `${product.name} Manufacturer in Lahore · SSG Containers Manufacturing`,
+      absolute: product.seo
+        ? `${product.seo.title} | SSG Containers`
+        : `${product.name} Manufacturer in Lahore · SSG Containers Manufacturing`,
     },
-    description: `${product.shortDescription} Sizes up to 12 × 40 ft, customized in Lahore.`,
+    description:
+      product.seo?.description ??
+      `${product.shortDescription} Sizes up to 12 × 40 ft, customized in Lahore.`,
     alternates: { canonical: productHref(product) },
   };
 }

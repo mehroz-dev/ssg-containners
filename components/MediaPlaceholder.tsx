@@ -2,7 +2,7 @@ import { ContainerIcon } from "@/components/icons";
 import { cn } from "@/lib/cn";
 
 /**
- * Stand-in for every photo spot until the client's own photos are ready:
+ * Stand-in for a photo spot that has no photo yet:
  * a neutral grey box with a container icon and a short label.
  */
 export function MediaPlaceholder({

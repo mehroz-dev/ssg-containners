@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans, IBM_Plex_Serif } from "next/font/google";
+import { BusinessJsonLd } from "@/components/BusinessJsonLd";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
-import { site } from "@/lib/site";
+import { homeTitle, site } from "@/lib/site";
 import "./globals.css";
 
 const plexSerif = IBM_Plex_Serif({
@@ -27,8 +28,7 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default:
-      "SSG Containers Manufacturing | Portable Office, Café & Shop Containers Pakistan",
+    default: homeTitle,
     template: `%s · ${site.name}`,
   },
   description: site.description,
@@ -42,6 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${plexSerif.variable} ${plexSans.variable} ${plexMono.variable} h-full antialiased`}
     >
       <body id="top" className="min-h-full">
+        <BusinessJsonLd />
         <Header />
         <main>{children}</main>
         <Footer />

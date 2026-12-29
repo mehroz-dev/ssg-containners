@@ -46,7 +46,7 @@ export function ProcessSection() {
               key={step.title}
               className="rounded-[1.75rem] border border-white/10 bg-white/[0.04] p-7 backdrop-blur-sm transition hover:border-white/25 hover:bg-white/[0.07] sm:p-8"
             >
-              <span className="grid h-12 w-12 place-items-center rounded-full border border-white/20 bg-linear-to-br from-primary to-sky-500 font-mono text-base text-white">
+              <span className="grid h-12 w-12 place-items-center rounded-full border border-white/20 bg-linear-to-br from-primary to-accent-soft font-mono text-base text-white">
                 {index + 1}
               </span>
               <h3 className="mt-6 text-2xl tracking-tight">{step.title}</h3>

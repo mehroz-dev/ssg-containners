@@ -3,18 +3,18 @@ import Link from "next/link";
 import { cn } from "@/lib/cn";
 import { site } from "@/lib/site";
 
-// Same logo, two wordmark colours: navy for the light header, white for the
-// navy footer. Sizes are the rendered CSS pixels of the 345×200 source.
+// Same logo, two wordmark colours: black for the light header, white for the
+// dark footer. Sizes are the rendered CSS pixels of the 480×184 source.
 const variants = {
   header: {
-    src: "/brand/ssg-containers-dark.png",
-    width: 83,
+    src: "/brand/ssg-logo-dark.png",
+    width: 125,
     height: 48,
     className: "h-12",
   },
   footer: {
-    src: "/brand/ssg-containers-light.png",
-    width: 138,
+    src: "/brand/ssg-logo-light.png",
+    width: 208,
     height: 80,
     className: "h-20",
   },

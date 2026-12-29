@@ -17,10 +17,10 @@ export function WhyChoose() {
           {whyChoose.map((item, index) => (
             <article
               key={item.title}
-              className="group relative overflow-hidden rounded-[1.75rem] border border-line bg-card p-7 transition duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_24px_50px_-28px_rgb(35_123_233/0.45)] sm:p-8"
+              className="group relative overflow-hidden rounded-[1.75rem] border border-line bg-card p-7 transition duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_24px_50px_-28px_rgb(238_63_36/0.45)] sm:p-8"
             >
               <div className="flex items-center justify-between">
-                <span className="grid h-12 w-12 place-items-center rounded-xl bg-linear-to-br from-primary/10 to-accent/10 text-primary transition group-hover:from-primary group-hover:to-sky-500 group-hover:text-white">
+                <span className="grid h-12 w-12 place-items-center rounded-xl bg-linear-to-br from-primary/10 to-accent/10 text-primary transition group-hover:from-primary group-hover:to-accent-soft group-hover:text-white">
                   <ValueIcon index={index} className="h-6 w-6" />
                 </span>
                 <span className="font-mono text-xs text-ink/35">

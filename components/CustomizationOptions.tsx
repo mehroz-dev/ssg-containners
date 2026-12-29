@@ -35,7 +35,7 @@ export function CustomizationOptions({
         <article
           key={group.id}
           className={cn(
-            "group flex flex-col rounded-[1.75rem] border border-line bg-card p-7 transition duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_24px_50px_-28px_rgb(35_123_233/0.45)] sm:p-8",
+            "group flex flex-col rounded-[1.75rem] border border-line bg-card p-7 transition duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_24px_50px_-28px_rgb(238_63_36/0.45)] sm:p-8",
             span(index),
           )}
         >
@@ -66,7 +66,7 @@ export function CustomizationOptions({
 
       <article
         className={cn(
-          "relative flex flex-col justify-between gap-8 overflow-hidden rounded-[1.75rem] bg-linear-to-br from-primary to-sky-500 p-7 text-white sm:p-8",
+          "relative flex flex-col justify-between gap-8 overflow-hidden rounded-[1.75rem] bg-linear-to-br from-primary to-accent-soft p-7 text-white sm:p-8",
           span(total - 1),
         )}
       >

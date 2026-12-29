@@ -289,7 +289,7 @@ export function ContactForm({ defaultType }: { defaultType?: string }) {
 
       <button
         type="submit"
-        className="group mt-6 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-white shadow-[0_8px_24px_-8px_rgb(35_123_233/0.6)] transition hover:bg-primary-hover"
+        className="group mt-6 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-white shadow-[0_8px_24px_-8px_rgb(238_63_36/0.6)] transition hover:bg-primary-hover"
       >
         Request a Quote
         <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />

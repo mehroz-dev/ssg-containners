@@ -1,21 +1,21 @@
 @import "tailwindcss";
 
-/* Light mode only: the palette and fonts match the Shahbaz Sons Group site. */
+/* Light mode only: the brand colour is the logo red; fonts match the Shahbaz Sons Group site. */
 :root {
   color-scheme: light;
   --background: #ffffff;
-  --primary: #237be9;
-  --primary-hover: #1c6ad0;
+  --primary: #ee3f24;
+  --primary-hover: #d2321a;
   --ink: #111111;
   --muted: #5c6370;
-  --surface: #f6f8fb;
+  --surface: #faf8f7;
   --card: #ffffff;
   --line: #e5e7eb;
   --line-strong: #d4d4d8;
-  --grid-line: rgb(15 23 42 / 0.05);
-  --navy: #0b1120;
-  --accent: #f26a2e;
-  --accent-soft: #fb923c;
+  --grid-line: rgb(17 17 17 / 0.05);
+  --navy: #0f0f10;
+  --accent: #ee3f24;
+  --accent-soft: #ff6b52;
 }
 
 @theme inline {
@@ -91,7 +91,7 @@ body {
       ),
       radial-gradient(
         80% 120% at 90% 140%,
-        rgb(35 123 233 / 0.08),
+        rgb(238 63 36 / 0.08),
         transparent 60%
       );
     mix-blend-mode: soft-light;
@@ -266,6 +266,6 @@ body {
 }
 
 ::selection {
-  background: #237be9;
+  background: #ee3f24;
   color: #ffffff;
 }

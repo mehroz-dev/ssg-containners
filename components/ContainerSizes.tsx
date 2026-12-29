@@ -84,7 +84,7 @@ export function ContainerSizes() {
                       className={cn(
                         "flex items-center justify-end rounded-md border-2 px-2 transition duration-300",
                         max
-                          ? "border-primary bg-primary shadow-[0_12px_30px_-12px_rgb(35_123_233/0.7)]"
+                          ? "border-primary bg-primary shadow-[0_12px_30px_-12px_rgb(238_63_36/0.7)]"
                           : "border-primary/50 bg-primary/10 group-hover:border-primary group-hover:bg-primary/20",
                       )}
                       style={{

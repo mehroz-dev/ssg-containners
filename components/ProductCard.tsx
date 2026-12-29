@@ -22,7 +22,7 @@ export function ProductCard({
   return (
     <article
       className={cn(
-        "group flex flex-col overflow-hidden rounded-[1.75rem] border border-line bg-card p-3 transition duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_24px_50px_-28px_rgb(35_123_233/0.45)]",
+        "group flex flex-col overflow-hidden rounded-[1.75rem] border border-line bg-card p-3 transition duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_24px_50px_-28px_rgb(238_63_36/0.45)]",
         className,
       )}
     >

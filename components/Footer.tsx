@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
@@ -25,7 +26,7 @@ function FinalCta() {
     <Container className="pt-20 pb-16 text-center sm:pt-28 sm:pb-20">
       <h2 className="mx-auto max-w-4xl text-4xl leading-[1.06] tracking-[-0.02em] sm:text-6xl lg:text-7xl">
         Let&apos;s Build{" "}
-        <span className="bg-linear-to-r from-primary via-sky-400 to-accent-soft bg-clip-text text-transparent">
+        <span className="bg-linear-to-r from-primary via-accent-soft to-accent-soft bg-clip-text text-transparent">
           Your Container
         </span>
       </h2>
@@ -52,7 +53,7 @@ export function Footer() {
 
   return (
     <footer className="relative isolate overflow-hidden rounded-t-[2rem] bg-navy text-white sm:rounded-t-[2.5rem]">
-      {/* Glow rising from the bottom, in the logo's blue and orange */}
+      {/* Glow rising from the bottom, in the logo's red */}
       <div
         aria-hidden
         className="absolute bottom-[-18rem] left-1/2 -z-10 h-[34rem] w-[70rem] -translate-x-1/2 rounded-full bg-primary/25 blur-[120px]"
@@ -65,7 +66,7 @@ export function Footer() {
       {/* Outlined wordmark watermark */}
       <p
         aria-hidden
-        className="pointer-events-none absolute inset-x-0 bottom-[-0.18em] -z-10 text-center font-serif text-[12.5vw] leading-none whitespace-nowrap text-transparent select-none [-webkit-text-stroke:1px_rgb(251_146_60/0.35)]"
+        className="pointer-events-none absolute inset-x-0 bottom-[-0.18em] -z-10 text-center font-serif text-[12.5vw] leading-none whitespace-nowrap text-transparent select-none [-webkit-text-stroke:1px_rgb(238_63_36/0.35)]"
       >
         SSG Containers
       </p>
@@ -150,16 +151,31 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col-reverse items-start justify-between gap-6 border-t border-white/10 py-7 text-xs text-white/55 sm:flex-row sm:items-center">
+        <div className="flex flex-col items-center gap-5 border-t border-white/10 py-7 text-center text-xs text-white/55 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:text-left">
           <p>
             © {year} {site.name}. All rights reserved.
           </p>
           <a
+            href="https://studio.mojjisbymehroz.com/"
+            target="_blank"
+            rel="noopener"
+            className="inline-flex items-center gap-3 transition hover:text-white"
+          >
+            Powered by
+            <Image
+              src="/brand/mojjis-studio.png"
+              alt="Mojji's Studio"
+              width={119}
+              height={28}
+              className="h-7 w-auto"
+            />
+          </a>
+          <a
             href="#top"
-            className="group inline-flex items-center gap-3 text-sm font-medium text-white/80 transition hover:text-white"
+            className="group inline-flex items-center gap-3 text-sm font-medium text-white/80 transition hover:text-white lg:justify-self-end"
           >
             Back to top
-            <span className="grid h-9 w-9 place-items-center rounded-full bg-primary shadow-[0_8px_24px_-6px_rgb(35_123_233/0.8)] transition group-hover:-translate-y-0.5">
+            <span className="grid h-9 w-9 place-items-center rounded-full bg-primary shadow-[0_8px_24px_-6px_rgb(238_63_36/0.8)] transition group-hover:-translate-y-0.5">
               <ArrowRight className="h-4 w-4 -rotate-90" />
             </span>
           </a>

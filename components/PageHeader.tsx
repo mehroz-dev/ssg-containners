@@ -77,7 +77,7 @@ export function PageHeader({
           {highlight ? (
             <>
               {" "}
-              <span className="bg-linear-to-r from-primary to-sky-500 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-primary to-accent-soft bg-clip-text text-transparent">
                 {highlight}
               </span>
             </>

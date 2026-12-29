@@ -20,7 +20,7 @@ export function HomeHero() {
 
           <h1 className="mt-5 font-serif text-5xl leading-[1.04] font-medium tracking-[-0.02em] text-ink sm:text-6xl lg:text-7xl">
             <span className="block whitespace-nowrap">Smart Spaces.</span>{" "}
-            <span className="block whitespace-nowrap bg-linear-to-r from-primary to-sky-500 bg-clip-text text-transparent">
+            <span className="block whitespace-nowrap bg-linear-to-r from-primary to-accent-soft bg-clip-text text-transparent">
               Built to Move.
             </span>
           </h1>
@@ -69,7 +69,7 @@ export function HomeHero() {
         >
           <div
             aria-hidden
-            className="animate-drift-c absolute -inset-6 -z-10 rounded-[3rem] bg-conic-[from_140deg] from-primary/50 via-cyan-300/50 via-40% to-orange-300/50 opacity-60 blur-3xl"
+            className="animate-drift-c absolute -inset-6 -z-10 rounded-[3rem] bg-conic-[from_140deg] from-primary/50 via-red-300/50 via-40% to-rose-300/50 opacity-60 blur-3xl"
           />
           <Photo
             photo={photos.cafeGlassFront}

@@ -41,13 +41,16 @@ export const sisterBusinesses = [
     name: GROUP_NAME,
     label: "Parent company",
     href: "https://shahbazsonsgroup.com",
-    mark: "/brand/ssg-mark.png",
+    mark: "/brand/shahbaz-sons-group.png",
+    // The image spells out the name, so the card shows it instead of text.
+    wordmark: true,
   },
   {
     name: "Imran Brothers",
     label: "Sister company",
     href: "https://imranbrothers.shahbazsonsgroup.com",
     mark: "/brand/imran-brothers-mark.png",
+    wordmark: false,
   },
 ] as const;
 
@@ -243,14 +246,9 @@ export const coreValues = [
 
 export const faqs = [
   {
-    question: "What is the maximum container size you manufacture?",
+    question: "What is your maximum container size?",
     answer:
       "Our maximum container size is 12 ft × 40 ft. We can also manufacture smaller sizes and customized dimensions according to customer requirements.",
-  },
-  {
-    question: "Can you manufacture a container according to my own design?",
-    answer:
-      "Yes. Customers can share their drawings, reference images or layout requirements. We can discuss the design and manufacture the container according to the approved specifications.",
   },
   {
     question: "Are your containers movable?",

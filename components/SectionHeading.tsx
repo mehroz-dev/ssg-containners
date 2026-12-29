@@ -40,7 +40,7 @@ export function SectionHeading({
         {accent ? (
           <>
             {" "}
-            <span className={dark ? "text-sky-400" : "text-primary"}>
+            <span className={dark ? "text-accent-soft" : "text-primary"}>
               {accent}
             </span>
           </>

@@ -63,7 +63,7 @@ export function Header() {
         <div className="flex shrink-0 items-center gap-2">
           <Link
             href={quoteHref}
-            className="group hidden items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-medium whitespace-nowrap text-white shadow-[0_8px_24px_-8px_rgb(242_106_46/0.7)] transition hover:bg-[#e05a1f] sm:inline-flex"
+            className="group hidden items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-medium whitespace-nowrap text-white shadow-[0_8px_24px_-8px_rgb(238_63_36/0.7)] transition hover:bg-primary-hover sm:inline-flex"
           >
             Request a Quote
             <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />

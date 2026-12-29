@@ -10,13 +10,13 @@ export function HeroBackdrop() {
       className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
     >
       {/* Base wash */}
-      <div className="absolute inset-0 bg-linear-to-br from-white via-[#f3f7ff] to-[#e8f0ff]" />
+      <div className="absolute inset-0 bg-linear-to-br from-white via-[#fff6f4] to-[#ffeae6]" />
 
       {/* Aurora glows (brand blue, cyan, indigo, and the logo's orange) */}
-      <div className="animate-drift-a absolute -top-48 -left-40 h-[38rem] w-[38rem] rounded-full bg-primary/45 blur-[110px]" />
-      <div className="animate-drift-b absolute top-[8%] right-[-12rem] h-[34rem] w-[34rem] rounded-full bg-cyan-300/55 blur-[110px]" />
-      <div className="animate-drift-c absolute bottom-[-14rem] left-[30%] h-[32rem] w-[40rem] rounded-full bg-indigo-400/35 blur-[120px]" />
-      <div className="animate-drift-b absolute bottom-[18%] left-[18%] h-72 w-72 rounded-full bg-orange-300/40 blur-[100px]" />
+      <div className="animate-drift-a absolute -top-48 -left-40 h-[38rem] w-[38rem] rounded-full bg-primary/25 blur-[110px]" />
+      <div className="animate-drift-b absolute top-[8%] right-[-12rem] h-[34rem] w-[34rem] rounded-full bg-red-300/35 blur-[110px]" />
+      <div className="animate-drift-c absolute bottom-[-14rem] left-[30%] h-[32rem] w-[40rem] rounded-full bg-rose-300/30 blur-[120px]" />
+      <div className="animate-drift-b absolute bottom-[18%] left-[18%] h-72 w-72 rounded-full bg-red-200/40 blur-[100px]" />
 
       {/* Fine grid, faded towards the edges */}
       <div className="hero-grid absolute inset-0 opacity-70" />
@@ -44,9 +44,9 @@ export function HeroBackdrop() {
         <svg viewBox="0 0 800 800" className="h-full w-full" fill="none">
           <defs>
             <linearGradient id="ring-stroke" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#237be9" stopOpacity="0.45" />
-              <stop offset="55%" stopColor="#22d3ee" stopOpacity="0.2" />
-              <stop offset="100%" stopColor="#f97316" stopOpacity="0.35" />
+              <stop offset="0%" stopColor="#ee3f24" stopOpacity="0.45" />
+              <stop offset="55%" stopColor="#ff6b52" stopOpacity="0.2" />
+              <stop offset="100%" stopColor="#ee3f24" stopOpacity="0.35" />
             </linearGradient>
           </defs>
           <circle
@@ -81,16 +81,16 @@ export function HeroBackdrop() {
             cx="400"
             cy="400"
             r="345"
-            stroke="#237be9"
+            stroke="#ee3f24"
             strokeOpacity="0.35"
             strokeWidth="1.5"
             strokeDasharray="2 10"
             strokeLinecap="round"
           />
-          <circle cx="400" cy="55" r="5" fill="#237be9" />
-          <circle cx="400" cy="55" r="12" fill="#237be9" fillOpacity="0.15" />
-          <circle cx="745" cy="400" r="4" fill="#f97316" />
-          <circle cx="156" cy="644" r="3.5" fill="#22d3ee" />
+          <circle cx="400" cy="55" r="5" fill="#ee3f24" />
+          <circle cx="400" cy="55" r="12" fill="#ee3f24" fillOpacity="0.15" />
+          <circle cx="745" cy="400" r="4" fill="#ee3f24" />
+          <circle cx="156" cy="644" r="3.5" fill="#ff6b52" />
         </svg>
       </div>
 
@@ -103,10 +103,10 @@ export function HeroBackdrop() {
       >
         <defs>
           <linearGradient id="road" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#237be9" stopOpacity="0" />
-            <stop offset="35%" stopColor="#237be9" stopOpacity="0.4" />
-            <stop offset="70%" stopColor="#22d3ee" stopOpacity="0.35" />
-            <stop offset="100%" stopColor="#f97316" stopOpacity="0" />
+            <stop offset="0%" stopColor="#ee3f24" stopOpacity="0" />
+            <stop offset="35%" stopColor="#ee3f24" stopOpacity="0.4" />
+            <stop offset="70%" stopColor="#ff6b52" stopOpacity="0.35" />
+            <stop offset="100%" stopColor="#ee3f24" stopOpacity="0" />
           </linearGradient>
         </defs>
         {[0, 1, 2, 3, 4].map((i) => (

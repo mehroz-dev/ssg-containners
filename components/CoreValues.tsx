@@ -22,7 +22,7 @@ export function CoreValues() {
                 className="group relative bg-card p-7 transition-colors duration-300 hover:bg-surface sm:p-8"
               >
                 <div className="flex items-center justify-between">
-                  <span className="grid h-12 w-12 place-items-center rounded-xl bg-linear-to-br from-primary/10 to-accent/10 text-primary transition group-hover:from-primary group-hover:to-sky-500 group-hover:text-white">
+                  <span className="grid h-12 w-12 place-items-center rounded-xl bg-linear-to-br from-primary/10 to-accent/10 text-primary transition group-hover:from-primary group-hover:to-accent-soft group-hover:text-white">
                     <ValueIcon index={index} className="h-6 w-6" />
                   </span>
                   <span className="font-mono text-xs text-ink/35">

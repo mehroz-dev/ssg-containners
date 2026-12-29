@@ -5,7 +5,7 @@ type Variant = "primary" | "outline-dark";
 
 const styles: Record<Variant, string> = {
   primary:
-    "bg-primary text-white shadow-[0_8px_24px_-8px_rgb(35_123_233/0.6)] hover:bg-primary-hover",
+    "bg-primary text-white shadow-[0_8px_24px_-8px_rgb(238_63_36/0.6)] hover:bg-primary-hover",
   "outline-dark": "border border-line-strong text-ink hover:bg-surface",
 };
 
